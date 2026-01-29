@@ -8,7 +8,6 @@ Vengo de un background en **Historia del Arte y Curaduría (UDLAP)**, lo que se 
 - Experiencia previa en entornos culturales y atención al cliente internacional; hoy lidero experiencias turísticas premium en Xochimilco, desarrollando habilidades como comunicación, resolución de problemas y gestión de experiencia.
 
 - ¿Quieres contactar conmigo?  
-  [![Linkedin Badge](https://img.shields.io/badge/-Andrea%20Moreno-blue?style=flat-square&logo=Linkedin&logoColor=white&link=Thttps://www.linkedin.com/in/andrea-moreno-sotelo/)]((https://www.linkedin.com/in/andrea-moreno-sotelo/))
 
 - 📩 **Email:** andreamoreno2108@gmail.com  
 - 💻 **GitHub:** https://github.com/ams2108
